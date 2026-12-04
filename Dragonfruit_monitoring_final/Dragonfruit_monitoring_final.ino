@@ -1,4 +1,3 @@
-
 #define ENABLE_USER_AUTH
 #define ENABLE_DATABASE
 
@@ -11,17 +10,17 @@
 #include <DHT.h>
 
 // ===== WIFI =====
-const char* ssid1 = "SCP-129";
-const char* pass1 = "Rayyan210138";
+const char* ssid1 = "Change to your wifi";
+const char* pass1 = "Change to your pass";
 
-const char* ssid2 = "POCONG X7 PRO";
-const char* pass2 = "RayyanSigma";
+const char* ssid2 = "Change to your wifi";
+const char* pass2 = "Change to your pass";
 
 // ===== FIREBASE =====
-#define API_KEY "AIzaSyDQzZEwVAclHKPoyXdgSY8nPahsyYQj_Jo"
-#define USER_EMAIL "rayyan140108@gmail.com"
-#define USER_PASSWORD "Rayyan210138"
-#define DATABASE_URL "https://monitoring-buah-naga-default-rtdb.asia-southeast1.firebasedatabase.app/"
+#define API_KEY "Your firebase API Key"
+#define USER_EMAIL "Your Firebase email"
+#define USER_PASSWORD "Your pass"
+#define DATABASE_URL "Your database link"
 
 // ===== SENSOR =====
 #define DHT_PIN 4
